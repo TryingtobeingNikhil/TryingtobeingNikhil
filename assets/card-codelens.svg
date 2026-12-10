@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" width="440" height="250" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"><title>CodeLens</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes c1{0%{fill-opacity:0}5.556%{fill-opacity:0}5.566%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c1{fill-opacity:0;animation:c1 9s linear infinite}
+@keyframes c2{0%{fill-opacity:0}6.111%{fill-opacity:0}6.121%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c2{fill-opacity:0;animation:c2 9s linear infinite}
+@keyframes c3{0%{fill-opacity:0}6.667%{fill-opacity:0}6.677%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c3{fill-opacity:0;animation:c3 9s linear infinite}
+@keyframes c4{0%{fill-opacity:0}7.222%{fill-opacity:0}7.232%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c4{fill-opacity:0;animation:c4 9s linear infinite}
+@keyframes c5{0%{fill-opacity:0}7.778%{fill-opacity:0}7.788%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c5{fill-opacity:0;animation:c5 9s linear infinite}
+@keyframes c6{0%{fill-opacity:0}8.333%{fill-opacity:0}8.343%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c6{fill-opacity:0;animation:c6 9s linear infinite}
+@keyframes c7{0%{fill-opacity:0}8.889%{fill-opacity:0}8.899%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c7{fill-opacity:0;animation:c7 9s linear infinite}
+@keyframes c8{0%{fill-opacity:0}9.444%{fill-opacity:0}9.454%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c8{fill-opacity:0;animation:c8 9s linear infinite}
+@keyframes c9{0%{fill-opacity:0}10.000%{fill-opacity:0}10.010%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c9{fill-opacity:0;animation:c9 9s linear infinite}
+@keyframes c10{0%{fill-opacity:0}10.556%{fill-opacity:0}10.566%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c10{fill-opacity:0;animation:c10 9s linear infinite}
+@keyframes c11{0%{fill-opacity:0}11.111%{fill-opacity:0}11.121%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c11{fill-opacity:0;animation:c11 9s linear infinite}
+@keyframes c12{0%{fill-opacity:0}11.667%{fill-opacity:0}11.677%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c12{fill-opacity:0;animation:c12 9s linear infinite}
+@keyframes c13{0%{fill-opacity:0}12.222%{fill-opacity:0}12.232%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c13{fill-opacity:0;animation:c13 9s linear infinite}
+@keyframes c14{0%{fill-opacity:0}12.778%{fill-opacity:0}12.788%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c14{fill-opacity:0;animation:c14 9s linear infinite}
+@keyframes c15{0%{fill-opacity:0}13.333%{fill-opacity:0}13.343%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c15{fill-opacity:0;animation:c15 9s linear infinite}
+@keyframes c16{0%{fill-opacity:0}13.889%{fill-opacity:0}13.899%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c16{fill-opacity:0;animation:c16 9s linear infinite}
+@keyframes c17{0%{fill-opacity:0}14.444%{fill-opacity:0}14.454%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c17{fill-opacity:0;animation:c17 9s linear infinite}
+@keyframes c18{0%{fill-opacity:0}15.000%{fill-opacity:0}15.010%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c18{fill-opacity:0;animation:c18 9s linear infinite}
+@keyframes c19{0%{fill-opacity:0}15.556%{fill-opacity:0}15.566%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c19{fill-opacity:0;animation:c19 9s linear infinite}
+@keyframes c20{0%{fill-opacity:0}16.111%{fill-opacity:0}16.121%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c20{fill-opacity:0;animation:c20 9s linear infinite}
+@keyframes c21{0%{fill-opacity:0}16.667%{fill-opacity:0}16.677%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c21{fill-opacity:0;animation:c21 9s linear infinite}
+@keyframes c22{0%{fill-opacity:0}17.222%{fill-opacity:0}17.232%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c22{fill-opacity:0;animation:c22 9s linear infinite}
+@keyframes c23{0%{fill-opacity:0}17.778%{fill-opacity:0}17.788%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c23{fill-opacity:0;animation:c23 9s linear infinite}
+@keyframes c24{0%{fill-opacity:0}18.333%{fill-opacity:0}18.343%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c24{fill-opacity:0;animation:c24 9s linear infinite}
+@keyframes c25{0%{fill-opacity:0}18.889%{fill-opacity:0}18.899%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c25{fill-opacity:0;animation:c25 9s linear infinite}
+@keyframes c26{0%{fill-opacity:0}19.444%{fill-opacity:0}19.454%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c26{fill-opacity:0;animation:c26 9s linear infinite}
+@keyframes c27{0%{fill-opacity:0}20.000%{fill-opacity:0}20.010%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c27{fill-opacity:0;animation:c27 9s linear infinite}
+@keyframes c28{0%{fill-opacity:0}20.556%{fill-opacity:0}20.566%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c28{fill-opacity:0;animation:c28 9s linear infinite}
+@keyframes c29{0%{fill-opacity:0}21.111%{fill-opacity:0}21.121%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c29{fill-opacity:0;animation:c29 9s linear infinite}
+@keyframes c30{0%{fill-opacity:0}21.667%{fill-opacity:0}21.677%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c30{fill-opacity:0;animation:c30 9s linear infinite}
+@keyframes c31{0%{fill-opacity:0}22.222%{fill-opacity:0}22.232%{fill-opacity:1}93.333%{fill-opacity:1}97.778%{fill-opacity:0}100%{fill-opacity:0}}.c31{fill-opacity:0;animation:c31 9s linear infinite}
+@keyframes c32{0%{opacity:0}28.333%{opacity:0}30.556%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.c32{opacity:0;animation:c32 9s linear infinite}
+@keyframes c33{0%{opacity:0}31.111%{opacity:0}33.333%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.c33{opacity:0;animation:c33 9s linear infinite}
+@keyframes c34{0%{opacity:0}33.889%{opacity:0}36.111%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.c34{opacity:0;animation:c34 9s linear infinite}
+</style>
+<rect x="1" y="1" width="438" height="248" rx="14" fill="#050a24" stroke="#1c2552" stroke-width="1.5"/>
+<text x="24" y="36" font-size="17" font-weight="700" fill="#dfe6ff">CodeLens</text>
+<text x="24" y="56" font-size="11.5" fill="#6f7aa8">search a codebase by intent, fully offline</text>
+<text x="416" y="34" font-size="10.5" fill="#2a3466" text-anchor="end">04/06</text>
+<line x1="24" y1="198" x2="416" y2="198" stroke="#1c2552"/>
+<text x="24" y="220" font-size="12" fill="#ffb35c">AST chunking · 9K+ chunks · sub-10ms search</text>
+<text x="24" y="237" font-size="10" fill="#6f7aa8">vs code · typescript · tree-sitter · ollama</text>
+<text x="24" y="80" font-size="10.5" fill="#6f7aa8" xml:space="preserve"><tspan text-decoration="line-through">ctrl+f "token"</tspan>  → 847 matches</text>
+<rect x="24" y="90" width="392" height="26" rx="6" fill="#0a1033" stroke="#d08a4e" stroke-opacity=".7"/>
+<text x="36" y="107.5" font-size="12" fill="#dfe6ff" xml:space="preserve"><tspan fill="#d08a4e">⌕ </tspan><tspan class="c1">w</tspan><tspan class="c2">h</tspan><tspan class="c3">e</tspan><tspan class="c4">r</tspan><tspan class="c5">e</tspan><tspan class="c6"> </tspan><tspan class="c7">d</tspan><tspan class="c8">o</tspan><tspan class="c9"> </tspan><tspan class="c10">w</tspan><tspan class="c11">e</tspan><tspan class="c12"> </tspan><tspan class="c13">r</tspan><tspan class="c14">e</tspan><tspan class="c15">f</tspan><tspan class="c16">r</tspan><tspan class="c17">e</tspan><tspan class="c18">s</tspan><tspan class="c19">h</tspan><tspan class="c20"> </tspan><tspan class="c21">j</tspan><tspan class="c22">w</tspan><tspan class="c23">t</tspan><tspan class="c24"> </tspan><tspan class="c25">t</tspan><tspan class="c26">o</tspan><tspan class="c27">k</tspan><tspan class="c28">e</tspan><tspan class="c29">n</tspan><tspan class="c30">s</tspan><tspan class="c31">?</tspan></text>
+<g class="c32"><rect x="24" y="126" width="392" height="19" rx="4" fill="#d08a4e" fill-opacity=".12"/><text x="34" y="140" font-size="11" fill="#6f7aa8">auth/session.ts</text><text x="170" y="140" font-size="11" fill="#6be3ff">refreshAccessToken()</text><rect x="342" y="132" width="64" height="5" rx="2.5" fill="#ffb35c" fill-opacity="0.90"/></g>
+<g class="c33"><text x="34" y="161" font-size="11" fill="#6f7aa8">middleware/jwt.py</text><text x="170" y="161" font-size="11" fill="#dfe6ff">rotate_on_expiry()</text><rect x="360" y="153" width="46" height="5" rx="2.5" fill="#ffb35c" fill-opacity="0.65"/></g>
+<g class="c34"><text x="34" y="182" font-size="11" fill="#6f7aa8">api/client.ts</text><text x="170" y="182" font-size="11" fill="#dfe6ff">retryOn401()</text><rect x="376" y="174" width="30" height="5" rx="2.5" fill="#ffb35c" fill-opacity="0.40"/></g>
+</svg>

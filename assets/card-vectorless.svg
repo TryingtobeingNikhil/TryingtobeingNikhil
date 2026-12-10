@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 250" width="440" height="250" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"><title>Vectorless RAGs</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes v1{0%{opacity:0}14.444%{opacity:0}17.778%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.v1{opacity:0;animation:v1 9s linear infinite}
+@keyframes v2{0%{opacity:0}25.556%{opacity:0}28.889%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.v2{opacity:0;animation:v2 9s linear infinite}
+@keyframes v3{0%{opacity:0}36.667%{opacity:0}40.000%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.v3{opacity:0;animation:v3 9s linear infinite}
+@keyframes v4{0%{opacity:0}11.111%{opacity:0}12.222%{opacity:1}16.111%{opacity:1}20.556%{opacity:0}100%{opacity:0}}.v4{opacity:0;animation:v4 9s linear infinite}
+@keyframes v5{0%{opacity:0}22.222%{opacity:0}23.333%{opacity:1}27.222%{opacity:1}31.667%{opacity:0}100%{opacity:0}}.v5{opacity:0;animation:v5 9s linear infinite}
+@keyframes v6{0%{opacity:0}33.333%{opacity:0}34.444%{opacity:1}38.333%{opacity:1}42.778%{opacity:0}100%{opacity:0}}.v6{opacity:0;animation:v6 9s linear infinite}
+@keyframes v7{0%{opacity:0}5.556%{opacity:0}7.778%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.v7{opacity:0;animation:v7 9s linear infinite}
+@keyframes v8{0%{opacity:0}16.667%{opacity:0}18.889%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.v8{opacity:0;animation:v8 9s linear infinite}
+@keyframes v9{0%{opacity:0}27.778%{opacity:0}30.000%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.v9{opacity:0;animation:v9 9s linear infinite}
+@keyframes v10{0%{opacity:0}38.889%{opacity:0}41.111%{opacity:1}93.333%{opacity:1}97.778%{opacity:0}100%{opacity:0}}.v10{opacity:0;animation:v10 9s linear infinite}
+</style>
+<rect x="1" y="1" width="438" height="248" rx="14" fill="#050a24" stroke="#1c2552" stroke-width="1.5"/>
+<text x="24" y="36" font-size="17" font-weight="700" fill="#dfe6ff">Vectorless RAGs</text>
+<text x="24" y="56" font-size="11.5" fill="#6f7aa8">is a vector DB a requirement or a habit?</text>
+<text x="416" y="34" font-size="10.5" fill="#2a3466" text-anchor="end">05/06</text>
+<line x1="24" y1="198" x2="416" y2="198" stroke="#1c2552"/>
+<text x="24" y="220" font-size="12" fill="#ffb35c">0 embeddings · 0 vector DB · tree traversal</text>
+<text x="24" y="237" font-size="10" fill="#6f7aa8">python · ollama · llama 3 · streamlit</text>
+<line x1="220" y1="76" x2="120" y2="102" stroke="#2a3466" stroke-width="1.2"/>
+<line x1="220" y1="76" x2="320" y2="102" stroke="#2a3466" stroke-width="1.2"/>
+<line x1="120" y1="102" x2="70" y2="128" stroke="#2a3466" stroke-width="1.2"/>
+<line x1="120" y1="102" x2="170" y2="128" stroke="#2a3466" stroke-width="1.2"/>
+<line x1="320" y1="102" x2="270" y2="128" stroke="#2a3466" stroke-width="1.2"/>
+<line x1="320" y1="102" x2="370" y2="128" stroke="#2a3466" stroke-width="1.2"/>
+<line x1="70" y1="128" x2="45" y2="156" stroke="#2a3466" stroke-width="1.2"/>
+<line x1="70" y1="128" x2="95" y2="156" stroke="#2a3466" stroke-width="1.2"/>
+<line x1="170" y1="128" x2="145" y2="156" stroke="#2a3466" stroke-width="1.2"/>
+<line x1="170" y1="128" x2="195" y2="156" stroke="#2a3466" stroke-width="1.2"/>
+<line x1="270" y1="128" x2="245" y2="156" stroke="#2a3466" stroke-width="1.2"/>
+<line x1="270" y1="128" x2="295" y2="156" stroke="#2a3466" stroke-width="1.2"/>
+<line x1="370" y1="128" x2="345" y2="156" stroke="#2a3466" stroke-width="1.2"/>
+<line x1="370" y1="128" x2="395" y2="156" stroke="#2a3466" stroke-width="1.2"/>
+<line class="v1" x1="220" y1="76" x2="320" y2="102" stroke="#ffb35c" stroke-width="2"/>
+<line class="v2" x1="320" y1="102" x2="270" y2="128" stroke="#ffb35c" stroke-width="2"/>
+<line class="v3" x1="270" y1="128" x2="245" y2="156" stroke="#ffb35c" stroke-width="2"/>
+<circle cx="220" cy="76" r="6" fill="#0a1033" stroke="#6f7aa8" stroke-width="1.2"/>
+<circle cx="120" cy="102" r="6" fill="#0a1033" stroke="#6f7aa8" stroke-width="1.2"/>
+<circle cx="320" cy="102" r="6" fill="#0a1033" stroke="#6f7aa8" stroke-width="1.2"/>
+<circle cx="70" cy="128" r="6" fill="#0a1033" stroke="#6f7aa8" stroke-width="1.2"/>
+<circle cx="170" cy="128" r="6" fill="#0a1033" stroke="#6f7aa8" stroke-width="1.2"/>
+<circle cx="270" cy="128" r="6" fill="#0a1033" stroke="#6f7aa8" stroke-width="1.2"/>
+<circle cx="370" cy="128" r="6" fill="#0a1033" stroke="#6f7aa8" stroke-width="1.2"/>
+<rect x="39" y="151" width="12" height="10" rx="2" fill="#0a1033" stroke="#6f7aa8" stroke-width="1"/>
+<rect x="89" y="151" width="12" height="10" rx="2" fill="#0a1033" stroke="#6f7aa8" stroke-width="1"/>
+<rect x="139" y="151" width="12" height="10" rx="2" fill="#0a1033" stroke="#6f7aa8" stroke-width="1"/>
+<rect x="189" y="151" width="12" height="10" rx="2" fill="#0a1033" stroke="#6f7aa8" stroke-width="1"/>
+<rect x="239" y="151" width="12" height="10" rx="2" fill="#0a1033" stroke="#6f7aa8" stroke-width="1"/>
+<rect x="289" y="151" width="12" height="10" rx="2" fill="#0a1033" stroke="#6f7aa8" stroke-width="1"/>
+<rect x="339" y="151" width="12" height="10" rx="2" fill="#0a1033" stroke="#6f7aa8" stroke-width="1"/>
+<rect x="389" y="151" width="12" height="10" rx="2" fill="#0a1033" stroke="#6f7aa8" stroke-width="1"/>
+<circle class="v4" cx="120" cy="102" r="9" fill="none" stroke="#ff7b72" stroke-opacity=".7" stroke-width="1.2"/>
+<circle class="v5" cx="370" cy="128" r="9" fill="none" stroke="#ff7b72" stroke-opacity=".7" stroke-width="1.2"/>
+<circle class="v6" cx="295" cy="156" r="9" fill="none" stroke="#ff7b72" stroke-opacity=".7" stroke-width="1.2"/>
+<g class="v7"><circle cx="220" cy="76" r="6" fill="#ffb35c"/><text x="208" y="80" font-size="9.5" fill="#ffb35c" text-anchor="end" letter-spacing=".5">index</text></g>
+<g class="v8"><circle cx="320" cy="102" r="6" fill="#ffb35c"/><text x="332" y="106" font-size="9.5" fill="#ffb35c" text-anchor="start" letter-spacing=".5">§ billing</text></g>
+<g class="v9"><circle cx="270" cy="128" r="6" fill="#ffb35c"/><text x="282" y="132" font-size="9.5" fill="#ffb35c" text-anchor="start" letter-spacing=".5">§ refunds</text></g>
+<g class="v10"><rect x="239" y="151" width="12" height="10" rx="2" fill="#ffb35c"/><text x="245" y="180" font-size="9.5" fill="#ffb35c" text-anchor="middle" letter-spacing=".5">¶ 4.2 → answer</text></g>
+<text x="24" y="80" font-size="9.5" fill="#6f7aa8" text-anchor="start" letter-spacing=".5">llm reads headings,</text>
+<text x="24" y="93" font-size="9.5" fill="#6f7aa8" text-anchor="start" letter-spacing=".5">picks a branch</text>
+</svg>
